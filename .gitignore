@@ -1,0 +1,23 @@
+# Secrets & auth — NEVER commit
+config.json
+session.session
+*.session
+*.session-journal
+
+# Runtime state & logs
+uploaded.txt
+uploader.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
